@@ -1,1 +1,1 @@
-create a db in compass and provide he same dbname and collection name.
+create a db in compass and provide the same dbname and collection name.
